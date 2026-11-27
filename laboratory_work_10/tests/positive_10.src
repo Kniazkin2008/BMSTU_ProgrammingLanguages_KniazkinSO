@@ -1,0 +1,6 @@
+#include "math.bmstu"
+#define MAX 100
+x = 5;
+    # define MIN 0
+
+# include "lib.bmstu"
